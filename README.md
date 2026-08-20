@@ -74,20 +74,6 @@ I'm a **BS Information Technology student** and aspiring full-stack web develope
 
 ---
 
-## 🚀 Featured Project
-
-### ☕ DuoBrew POS
-
-A **Point-of-Sale web application** built for a small coffee and milk tea business.
-
-**Tech Stack:** Next.js · TypeScript · Supabase · PostgreSQL · Tailwind CSS
-
-* 🔐 Authentication
-* 👥 Role-based access control
-* 📦 Product management
-* 🧾 Sales and transaction management
-* 📊 Dashboard and reporting
-* 🔒 Supabase Row Level Security
 
 ---
 
